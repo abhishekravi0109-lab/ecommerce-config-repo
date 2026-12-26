@@ -2,6 +2,13 @@ server:
   port: 8080
 
 spring:
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8180/realms/ecommerce
+          audiences:
+            - ecommerce-api
   cloud:
     gateway:
       server:
